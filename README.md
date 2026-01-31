@@ -1,2 +1,4 @@
 #SKILLS
 -PYTHON
+-C
+-HTML
